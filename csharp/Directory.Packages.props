@@ -9,6 +9,6 @@
     <PackageVersion Include="Mapster" Version="10.0.14" />
     <PackageVersion Include="Moq" Version="4.21.0" />
     <PackageVersion Include="xunit.analyzers" Version="2.3.0" />
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
   </ItemGroup>
 </Project>
