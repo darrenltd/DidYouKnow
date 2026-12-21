@@ -1,7 +1,7 @@
 {
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "cspell": "10.6.0",
+    "@biomejs/biome": "2.6.11",
+    "cspell": "10.7.0",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
